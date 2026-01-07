@@ -1,0 +1,188 @@
+<svg width="1200" height="320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+
+      .key { fill: #2d3748; stroke: #4a5568; stroke-width: 2; rx: 4; }
+      .key-label { fill: #e2e8f0; font-family: 'Monaco', 'Courier New', monospace; font-size: 13px; text-anchor: middle; }
+      .key-sub { fill: #a0aec0; font-family: 'Monaco', 'Courier New', monospace; font-size: 9px; text-anchor: middle; }
+      .mouse-key { fill: #4299e1; stroke: #2b6cb0; stroke-width: 2; rx: 4; }
+      .number-key { fill: #48bb78; stroke: #2f855a; stroke-width: 2; rx: 4; }
+      .symbol-key { fill: #f687b3; stroke: #d53f8c; stroke-width: 2; rx: 4; }
+      .special-key { fill: #805ad5; stroke: #553c9a; stroke-width: 2; rx: 4; }
+      .bt-key { fill: #ed8936; stroke: #c05621; stroke-width: 2; rx: 4; }
+      .rgb-key { fill: #9f7aea; stroke: #6b46c1; stroke-width: 2; rx: 4; }
+      .nav-key { fill: #4299e1; stroke: #2b6cb0; stroke-width: 2; rx: 4; }
+      .fn-key { fill: #f6ad55; stroke: #dd6b20; stroke-width: 2; rx: 4; }
+      .output-key { fill: #ed8936; stroke: #c05621; stroke-width: 2; rx: 4; }
+      .system-key { fill: #fc8181; stroke: #c53030; stroke-width: 2; rx: 4; }
+      .layer-title { fill: #e2e8f0; font-family: 'Monaco', 'Courier New', monospace; font-size: 18px; font-weight: bold; }
+
+    </style>
+  </defs>
+
+  <text x="600" y="25" class="layer-title" text-anchor="middle">NUMBER</text>
+
+  <rect x="10" y="50" width="50" height="50" class="key"/>
+  <text x="35" y="80" class="key-label">---</text>
+
+  <rect x="70" y="50" width="50" height="50" class="number-key"/>
+  <text x="95" y="80" class="key-label">1</text>
+
+  <rect x="130" y="50" width="50" height="50" class="number-key"/>
+  <text x="155" y="80" class="key-label">2</text>
+
+  <rect x="190" y="50" width="50" height="50" class="number-key"/>
+  <text x="215" y="80" class="key-label">3</text>
+
+  <rect x="250" y="50" width="50" height="50" class="number-key"/>
+  <text x="275" y="80" class="key-label">4</text>
+
+  <rect x="310" y="50" width="50" height="50" class="number-key"/>
+  <text x="335" y="80" class="key-label">5</text>
+
+  <rect x="520" y="50" width="50" height="50" class="nav-key"/>
+  <text x="545" y="80" class="key-label">↑</text>
+
+  <rect x="680" y="50" width="50" height="50" class="number-key"/>
+  <text x="705" y="80" class="key-label">6</text>
+
+  <rect x="740" y="50" width="50" height="50" class="number-key"/>
+  <text x="765" y="80" class="key-label">7</text>
+
+  <rect x="800" y="50" width="50" height="50" class="number-key"/>
+  <text x="825" y="80" class="key-label">8</text>
+
+  <rect x="860" y="50" width="50" height="50" class="number-key"/>
+  <text x="885" y="80" class="key-label">9</text>
+
+  <rect x="920" y="50" width="50" height="50" class="number-key"/>
+  <text x="945" y="80" class="key-label">0</text>
+
+  <rect x="980" y="50" width="70" height="50" class="key"/>
+  <text x="1015" y="80" class="key-label">BSPC</text>
+
+  <rect x="10" y="110" width="50" height="50" class="bt-key"/>
+  <text x="35" y="132" class="key-label">BT</text>
+  <text x="35" y="145" class="key-sub">Clear</text>
+
+  <rect x="70" y="110" width="50" height="50" class="bt-key"/>
+  <text x="95" y="132" class="key-label">BT0</text>
+  <text x="95" y="145" class="key-sub">Pair1</text>
+
+  <rect x="130" y="110" width="50" height="50" class="bt-key"/>
+  <text x="155" y="132" class="key-label">BT1</text>
+  <text x="155" y="145" class="key-sub">Pair2</text>
+
+  <rect x="190" y="110" width="50" height="50" class="bt-key"/>
+  <text x="215" y="132" class="key-label">BT2</text>
+  <text x="215" y="145" class="key-sub">Pair3</text>
+
+  <rect x="250" y="110" width="50" height="50" class="bt-key"/>
+  <text x="275" y="132" class="key-label">BT3</text>
+  <text x="275" y="145" class="key-sub">Pair4</text>
+
+  <rect x="310" y="110" width="50" height="50" class="bt-key"/>
+  <text x="335" y="132" class="key-label">BT4</text>
+  <text x="335" y="145" class="key-sub">Pair5</text>
+
+  <rect x="470" y="110" width="50" height="50" class="nav-key"/>
+  <text x="495" y="140" class="key-label">←</text>
+
+  <rect x="520" y="110" width="50" height="50" class="key"/>
+  <text x="545" y="140" class="key-label">ENT</text>
+
+  <rect x="570" y="110" width="50" height="50" class="nav-key"/>
+  <text x="595" y="140" class="key-label">→</text>
+
+  <rect x="680" y="110" width="50" height="50" class="key"/>
+  <text x="705" y="140" class="key-label">---</text>
+
+  <rect x="740" y="110" width="50" height="50" class="number-key"/>
+  <text x="765" y="140" class="key-label">4</text>
+
+  <rect x="800" y="110" width="50" height="50" class="number-key"/>
+  <text x="825" y="140" class="key-label">5</text>
+
+  <rect x="860" y="110" width="50" height="50" class="number-key"/>
+  <text x="885" y="140" class="key-label">6</text>
+
+  <rect x="920" y="110" width="50" height="50" class="nav-key"/>
+  <text x="945" y="140" class="key-label">HOME</text>
+
+  <rect x="980" y="110" width="50" height="50" class="nav-key"/>
+  <text x="1005" y="140" class="key-label">PG↑</text>
+
+  <rect x="10" y="170" width="50" height="50" class="rgb-key"/>
+  <text x="35" y="192" class="key-label">RGB</text>
+  <text x="35" y="205" class="key-sub">ON</text>
+
+  <rect x="70" y="170" width="50" height="50" class="rgb-key"/>
+  <text x="95" y="192" class="key-label">RGB</text>
+  <text x="95" y="205" class="key-sub">OFF</text>
+
+  <rect x="130" y="170" width="50" height="50" class="rgb-key"/>
+  <text x="155" y="192" class="key-label">EFF</text>
+  <text x="155" y="205" class="key-sub">Next</text>
+
+  <rect x="190" y="170" width="50" height="50" class="rgb-key"/>
+  <text x="215" y="200" class="key-label">BRI+</text>
+
+  <rect x="250" y="170" width="50" height="50" class="rgb-key"/>
+  <text x="275" y="200" class="key-label">BRI-</text>
+
+  <rect x="310" y="170" width="50" height="50" class="rgb-key"/>
+  <text x="335" y="200" class="key-label">SPD+</text>
+
+  <rect x="370" y="170" width="50" height="50" class="key"/>
+  <text x="395" y="200" class="key-label">MUTE</text>
+
+  <rect x="520" y="170" width="50" height="50" class="nav-key"/>
+  <text x="545" y="200" class="key-label">↓</text>
+
+  <rect x="680" y="170" width="50" height="50" class="number-key"/>
+  <text x="705" y="200" class="key-label">0</text>
+
+  <rect x="740" y="170" width="50" height="50" class="number-key"/>
+  <text x="765" y="200" class="key-label">1</text>
+
+  <rect x="800" y="170" width="50" height="50" class="number-key"/>
+  <text x="825" y="200" class="key-label">2</text>
+
+  <rect x="860" y="170" width="50" height="50" class="number-key"/>
+  <text x="885" y="200" class="key-label">3</text>
+
+  <rect x="920" y="170" width="50" height="50" class="nav-key"/>
+  <text x="945" y="200" class="key-label">END</text>
+
+  <rect x="980" y="170" width="50" height="50" class="nav-key"/>
+  <text x="1005" y="200" class="key-label">PG↓</text>
+
+  <rect x="130" y="230" width="50" height="50" class="key"/>
+  <text x="155" y="260" class="key-label">---</text>
+
+  <rect x="190" y="230" width="50" height="50" class="key"/>
+  <text x="215" y="260" class="key-label">---</text>
+
+  <rect x="250" y="230" width="70" height="50" class="key"/>
+  <text x="285" y="260" class="key-label">---</text>
+
+  <rect x="680" y="230" width="70" height="50" class="key"/>
+  <text x="715" y="260" class="key-label">ENT</text>
+
+  <rect x="760" y="230" width="50" height="50" class="key"/>
+  <text x="785" y="260" class="key-label">---</text>
+
+  <rect x="820" y="230" width="50" height="50" class="key"/>
+  <text x="845" y="260" class="key-label">---</text>
+
+  <!-- Legend -->
+  <text x="30" y="305" class="key-sub" text-anchor="start">Legend:</text>
+  <rect x="100" y="292" width="75" height="18" class="bt-key"/>
+  <text x="137" y="305" class="key-sub" text-anchor="middle">Bluetooth</text>
+  <rect x="185" y="292" width="80" height="18" class="nav-key"/>
+  <text x="225" y="305" class="key-sub" text-anchor="middle">Navigation</text>
+  <rect x="275" y="292" width="62" height="18" class="number-key"/>
+  <text x="306" y="305" class="key-sub" text-anchor="middle">Numbers</text>
+  <rect x="347" y="292" width="38" height="18" class="rgb-key"/>
+  <text x="366" y="305" class="key-sub" text-anchor="middle">RGB</text>
+</svg>

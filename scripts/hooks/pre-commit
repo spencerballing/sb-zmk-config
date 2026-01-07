@@ -1,0 +1,25 @@
+#!/bin/bash
+
+# Pre-commit hook for ZMK keymap SVG generation
+# Automatically regenerates SVG diagrams when keymap changes
+
+# Get repository root
+REPO_ROOT=$(git rev-parse --show-toplevel)
+
+# Check if keymap file is being committed
+if git diff --cached --name-only | grep -q "config/sb_corne.keymap"; then
+    echo "⚡ Keymap changed, regenerating SVG diagrams..."
+
+    # Run the generator script
+    if python3 "$REPO_ROOT/scripts/generate_keymaps.py"; then
+        # Stage the updated SVG files
+        git add "$REPO_ROOT/assets/layer"*.svg
+        echo "✓ SVG diagrams updated and staged"
+    else
+        echo "⚠ Warning: Failed to regenerate SVG diagrams"
+        echo "  Commit will proceed, but SVGs may be out of sync"
+    fi
+fi
+
+# Always exit 0 to allow commit
+exit 0

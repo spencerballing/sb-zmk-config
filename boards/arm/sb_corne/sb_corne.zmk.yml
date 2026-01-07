@@ -1,0 +1,17 @@
+file_format: "1"
+id: sb_corne
+name: SB Corne
+url: https://github.com/spencerballing/sb-zmk-config
+type: board
+arch: arm
+features:
+  - keys
+  - display
+  - underglow
+  - encoder
+outputs:
+  - usb
+  - ble
+siblings:
+  - sb_corne_left
+  - sb_corne_right
